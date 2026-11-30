@@ -37,7 +37,6 @@
       "sameAs": [
         "https://www.instagram.com/blu.odisseo/",
         "https://www.youtube.com/c/edoardotacconi",
-        "https://bluodisseo.substack.com",
         "https://www.fragrantica.it/perfume/Comedia/Comedia-Delle-Mie-Brame-104525.html",
         "https://www.ateneodellolfatto.com/discrezione-trend-profumo/"
       ]
@@ -304,15 +303,14 @@
 
   /* Press */
   .sub { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--fg-2); }
-  .channels { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
+  .channels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+  @media (max-width: 640px) { .channels { grid-template-columns: 1fr; } }
   .channels > .card { min-width: 0; }
   .yt-thumb { background: var(--ink); padding: 0; }
   .yt-thumb iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
   .embed-fallback { position: absolute; inset: 0; display: grid; place-items: center; color: #e9e7e0; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; background: radial-gradient(ellipse at 30% 20%, rgba(138,160,209,0.35), transparent 60%), var(--ink); }
   .ig-wrap { min-height: 150px; }
   .ig-wrap behold-widget { display: block; }
-  .sub-thumb { padding: 0; }
-  .sub-thumb iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: var(--bg-2); }
   .press { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
   .thumb { position: relative; }
   .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -713,13 +711,6 @@
           <h3 class="en">Raw materials, accords, laboratory backstage.</h3><h3 class="fr">Matières premières, accords, coulisses du laboratoire.</h3>
           <a class="go" href="https://www.instagram.com/blu.odisseo/" target="_blank" rel="noopener"><span class="it">Apri il profilo</span><span class="en">Open profile</span><span class="fr">Ouvrir le profil</span> →</a>
         </div>
-        <div class="card embed sub-embed" data-embed="substack" data-pub="bluodisseo">
-          <div class="thumb sub-thumb"><iframe src="https://bluodisseo.substack.com/embed" title="Iscriviti alla newsletter Blu Odisseo" loading="lazy"></iframe></div>
-          <div class="k">Substack · Blu Odisseo</div>
-          <h3 class="it">Articoli e approfondimenti sulla profumeria tra scienza e arte.</h3>
-          <h3 class="en">Articles and in-depth pieces on perfumery between science and art.</h3><h3 class="fr">Articles et approfondissements sur la parfumerie, entre science et art.</h3>
-          <a class="go" href="https://bluodisseo.substack.com" target="_blank" rel="noopener"><span class="it">Leggi e iscriviti</span><span class="en">Read and subscribe</span><span class="fr">Lire et s'abonner</span> →</a>
-        </div>
       </div>
 
       <div class="sub"><span class="it">Articoli e interviste</span><span class="en">Articles and interviews</span><span class="fr">Articles et entretiens</span></div>
@@ -759,7 +750,6 @@
     <div class="socials">
       <a href="https://www.instagram.com/blu.odisseo/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.youtube.com/c/edoardotacconi" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://bluodisseo.substack.com" target="_blank" rel="noopener">Substack</a>
       <a href="#contact">E-mail</a>
       <a href="privacy/">Privacy</a>
     </div>
